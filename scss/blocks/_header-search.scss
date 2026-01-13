@@ -1,0 +1,29 @@
+.header-search {
+  position: fixed;
+  // display: none;
+  display: block;
+  z-index: 2;
+  left: 0;
+  top: 56px;
+  width: 100%;
+  min-height: 52px;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  background-color: $color-white;
+  padding: 41px 0 37px 0;
+
+  @include vp-768 {
+    padding: 65px 0 39px 0;
+  }
+
+  @include vp-1024 {
+    top: 72px;
+    padding: 41px 0 37px 0;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+  }
+
+  @include vp-1304 {
+    padding: 61px 0 56px 0;
+  }
+}

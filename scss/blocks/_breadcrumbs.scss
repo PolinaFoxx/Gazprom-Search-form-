@@ -1,0 +1,59 @@
+.breadcrumbs {
+    display: block;
+    margin: 0 0 40px 0;
+
+    @include vp-1024 {
+        margin: 0 0 46px 0;
+        padding-top: 21px;
+    }
+
+    &__list {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 19px;
+    }
+
+    &__item:last-child {
+        overflow: hidden;
+    }
+
+    &__link {
+        font-size: 13px;
+        line-height: 16px;
+    }
+
+    &__title {
+        position: relative;
+        font-size: 13px;
+        line-height: 16px;
+        display: flex;
+        color: $color-storm-grey-1;
+
+        @include vp-1024 {
+            font-size: 14px;
+        }
+
+        &::after {
+            content: "";
+            height: 3px;
+            width: 3px;
+            background-color: $color-storm-grey-1;
+            position: absolute;
+            right: -9px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        &:not(a) {
+            color: $color-black-russian;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+            display: block;
+        }
+    }
+
+}

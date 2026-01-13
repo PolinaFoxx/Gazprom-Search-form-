@@ -1,0 +1,78 @@
+.loupe {
+    margin-bottom: 139px;
+
+    @include vp-768 {
+        margin-bottom: 78px;
+    }
+    @include vp-1304{
+        margin-bottom: 76px;
+    }
+
+    &__img {
+        margin-bottom: 22px;
+        @include vp-768{
+            margin-bottom: 0;
+        }
+    }
+
+    &__content {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+
+        @include vp-768 {
+            flex-direction: row;
+            justify-content: center;
+            gap: 38px;
+        }
+
+        @include vp-1024 {
+            gap: 63px;
+            width: 62%;
+            margin: 0 auto;
+            justify-content: flex-start;
+        }
+
+        @include vp-1304 {
+            width: 48%;
+        }
+    }
+
+    &__title {
+        margin: 0 0 9px 0;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        color: $color-black-russian;
+
+        @include vp-768 {
+            font-size: 25px;
+            line-height: 28px;
+        }
+
+        @include vp-1024 {
+            font-size: 27px;
+            margin: 0 0 12px 0;
+            line-height: 36px;
+        }
+    }
+
+    &__text {
+        margin: 0;
+        font-size: 14px;
+        line-height: 18px;
+
+        @include vp-768 {
+            font-size: 15px;
+            line-height: 18px;
+        }
+
+        @include vp-1024 {
+
+            font-size: 16px;
+            line-height: 22px;
+        }
+    }
+
+}

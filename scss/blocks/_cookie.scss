@@ -1,0 +1,129 @@
+.cookie {
+    position: fixed;
+    right: 17px;
+    bottom: 20px;
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-end;
+
+    @include vp-768 {
+        right: 23px;
+        bottom: 6px;
+        gap: 20px;
+    }
+
+    @include vp-1304 {
+        bottom: 29%;
+        gap: 21px;
+    }
+
+
+    &--active {
+        display: flex;
+    }
+
+    &__content {
+        box-shadow: 0px 6px 20px rgba(50, 54, 65, 0.2);
+        padding: 12px;
+        border-radius: 12px;
+        width: 330px;
+        background-color: $color-white;
+        position: relative;
+
+        @include vp-768 {
+            width: 380px;
+            padding: 16px;
+        }
+
+        &::after {
+            content: "";
+            height: calc(100% - 24px);
+            width: 1px;
+            top: 51%;
+
+            transform: translateY(-50%);
+            right: 49px;
+            background-color: $color-hawkes-blue;
+            position: absolute;
+
+            @include vp-768 {
+                right: 60px;
+                height: calc(100% - 36px);
+
+            }
+
+            @include vp-1304 {
+                right: 62px;
+            }
+
+        }
+
+
+    }
+
+    &__like {
+        display: block;
+        background-color: $color-black-russian;
+        border-radius: 30px;
+        width: 48px;
+        height: 48px;
+        padding: 9px;
+        cursor: pointer;
+
+        @include vp-768 {
+            right: 24px;
+        }
+
+        &:hover,
+        &:focus-visible {
+            background-color: $color-blue-zodiac;
+        }
+    }
+
+    &__text {
+        margin: 0;
+        font-size: 10px;
+        line-height: 12px;
+        max-width: 263px;
+
+        @include vp-768 {
+            font-size: 12px;
+            line-height: 13.5px;
+            max-width: 284px;
+        }
+
+        @include vp-1024 {
+            font-size: 13px;
+            line-height: 16px;
+        }
+    }
+
+    &__btn {
+        padding: 0;
+        border: 0;
+        color: $color-mischka;
+        background-color: transparent;
+        position: absolute;
+        right: 18px;
+        top: 51%;
+        transform: translateY(-50%);
+        cursor: pointer;
+
+        @include vp-768 {
+            right: 23px;
+        }
+
+        @include vp-1024 {
+            right: 24px;
+        }
+
+        @include vp-1304 {
+            top: 50%;
+        }
+    }
+
+    &__link {
+        color: $color-royal-blue-1;
+    }
+}
